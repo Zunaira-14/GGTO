@@ -33,7 +33,7 @@ function AboutUS() {
             <i className="fa-solid fa-arrow-right text-amber-600 mr-2"></i>Travel With Us
           </p>
 
-          <h1 className="text-lg sm:text-xl md:text-2xl leading-relaxed max-w-3xl text-gray-700">
+          <h1 className="text-lg sm:text-xl md:text-2xl leading-relaxed max-w-3xl text-gray-800">
             No matter who you are or where you are going, our travel brands help
             every type of traveler not only find the trip that's right for them,
             but get the best value every time.
