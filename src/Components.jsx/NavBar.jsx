@@ -11,7 +11,7 @@ function NavBar() {
         <img src='logo.svg' alt='logo' className='h-12 w-auto'/>
       </div>
       <div>
-        <button className='flex text-cyan-900  border border-amber-900  rounded-full hover:bg-emerald-300 text-sm  px-4 py-2'>
+        <button className='flex text-cyan-900  border border-amber-800  rounded-full hover:bg-emerald-300 text-sm  px-4 py-2'>
           <Download className='h-4 w-4'/>
           {/* <Download/> */}
           Get The App
